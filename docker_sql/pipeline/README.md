@@ -107,7 +107,3 @@ NYC Taxi data from: https://github.com/DataTalksClub/nyc-tlc-data
 2. Make your changes
 3. Commit and push
 4. Create a pull request
-
-## License
-
-MIT
